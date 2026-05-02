@@ -26,7 +26,7 @@ Without this fix, a failed OTA update can brick the repeater and require physica
 
 2. Connect your repeater to your computer via USB.  
 3. Double-click the button beside the USB port on the RAK board or the reset button on other boards.  
-   - The green LED should turn on, indicating DFU mode (On the RAK specically this will occour).  
+   - The green LED should turn on, indicating DFU mode (On the RAK specifically this will occur).  
 4. A new **USB drive** should appear on your computer.  
 5. Drag the `.uf2` file into the drive.  
 6. The copy will appear to fail, and the board will reboot — **this is expected**.  

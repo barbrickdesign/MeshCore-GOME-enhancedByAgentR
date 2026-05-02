@@ -40,7 +40,7 @@ The steps below modify the PlatformIO configuration to add SH1106 display suppor
 1. Clone the MeshCore repo:
 
     ```bash
-    git clone https://github.com/ripplebiz/MeshCore.git
+    git clone https://github.com/meshcore-dev/MeshCore.git
     ```
 
 2. Change into the project directory:

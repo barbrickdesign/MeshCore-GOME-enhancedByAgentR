@@ -1,6 +1,6 @@
 # MeshCore Packet Capture (Standalone Repeater Listener)
 
-This guide explains how to install and run a **custom build of MeshCore repeater firmware** on a **HeltekV3 or HeltekV4** to act as a standalone packet capture device that forwards logs directly to [analyzer.letsme.sh](https://analyzer.letsmesh.net).  
+This guide explains how to install and run a **custom build of MeshCore repeater firmware** on a **HeltecV3 or HeltecV4** to act as a standalone packet capture device that forwards logs directly to [analyzer.letsmesh.net](https://analyzer.letsmesh.net).  
 This setup does **not** require a Raspberry Pi, VM, or companion node.
 
 ## Overview
@@ -15,11 +15,13 @@ To avoid ID collisions, each device must have a unique private key.
 ## Scope
 
 This setup covers packet capture from a standalone repeater node only.  
-```Note:If you wish to run a full repeater, simply skip the step where repeat is disabled.```
+
+!!! note
+    If you wish to run a full repeater, simply skip the step where repeat is disabled.
 
 ## Requirements
 
-* Heltek V3 or Heltek V4 board  
+* Heltec V3 or Heltec V4 board  
 * USB-C cable  
 * Wi-Fi network access  
 * Basic familiarity with the [MeshCore Flasher](https://meshcore.io/flasher) tool  
@@ -30,9 +32,9 @@ The firmware can be downloaded directly from [Repeater MQTT Firmware](https://an
 
 ## Firmware Installation
 
-1. Download the Heltek MQTT Repeater Firmware you wish to use
+1. Download the Heltec MQTT Repeater Firmware you wish to use
 
-2. Go to [MeshCore Flasher](https://meshcore.io/flasher) and click **HeltekV3 or HeltekV4 depending on your model**  
+2. Go to [MeshCore Flasher](https://meshcore.io/flasher) and click **HeltecV3 or HeltecV4 depending on your model**  
 
 3. Select **Repeater**  
 
@@ -46,7 +48,7 @@ The firmware can be downloaded directly from [Repeater MQTT Firmware](https://an
 
 8. Click **Custom Firmware**  
 
-9. Select the Heltek MQTT Repeater firmware you downloaded in step 1.  
+9. Select the Heltec MQTT Repeater firmware you downloaded in step 1.  
 
 10. **Do NOT click Erase Device** — if you erase here, the firmware will not boot.  
 
