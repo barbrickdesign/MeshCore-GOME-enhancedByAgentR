@@ -1,10 +1,11 @@
+# Flashing and Configuring a Room Server
 
-← Home
+This guide will help you flash a node and configure it to operate as a MeshCore Room Server.
 
-Follow these steps to flash and configure a device as a MeshCore Room Server:
+---
 
-## Configuring a Room Server
-### Flashing the Firmware
+## Flashing a Room Server
+
 1. Open the MeshCore Web Flasher: [Link](https://meshcore.io/flasher)
 
 2. Select your device from the list.
@@ -17,32 +18,38 @@ Follow these steps to flash and configure a device as a MeshCore Room Server:
 
 6. Select your desired version (the most recent is generally recommended).
 
-7. Click **Flash**.  
+7. Click **Flash**.
 
 **Note:** Sometimes after erasing, the flash step may fail.  
+If this happens, refresh the page, click **Enter DFU Mode** again, and then click **Flash** to retry.
 
-If this happens, refresh the page, click **Enter DFU Mode** again, and then click **Flash** to retry.  
+---
 
-### Configuring the Room Server
+## Configuring a Room Server
+
 8. After the flash is complete, click **Configure via USB**.
-  
-9. Select your console device and click **Connect**.  
 
-10. Set a descriptive **name** for your Room Server.  
+9. Select your console device and click **Connect**.
 
-11. Set both a **guest password** and an **admin password**.  
+10. Set a descriptive **name** for your Room Server.
 
-12. Choose your radio preset: in Ottawa use **USA/Canada (Recommended)**.  
+11. Set both a **guest password** and an **admin password**.
 
-13. Click **Save Settings**.  
+12. Choose your radio preset: in Ottawa use **USA/Canada (Recommended)**.
 
-14. Click **Reboot**.  
+13. Click **Save Settings**.
 
-### Final Steps
-15. Connect back to the device via the console.  
+14. Click **Reboot**.
 
-16. Click **Send Advert**.  
+---
 
-17. On your companion node, it should now discover your Room Server.  
+## Final Steps
+
+15. Connect back to the device via the console.
+
+16. Click **Send Advert**.
+
+17. On your companion node, it should now discover your Room Server.
 
 18. Log in from your companion node to the Room Server using the **guest password**.
+

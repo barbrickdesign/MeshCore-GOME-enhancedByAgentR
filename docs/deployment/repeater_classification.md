@@ -1,4 +1,4 @@
-## GOME MeshCore Repeater Classification (WIP)
+# GOME MeshCore Repeater Classification (WIP)
 
 Below is an attempt to classify repeaters so they can be deployed and managed according to a consistent spec. These categories describe the repeater’s intended role in the network (not just what it *happens* to do on a good day).
 

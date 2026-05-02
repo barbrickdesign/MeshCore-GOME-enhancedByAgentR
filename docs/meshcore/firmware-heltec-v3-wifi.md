@@ -40,7 +40,7 @@ Your SSID and password are embedded at compile time, so do **not** share compile
 1. Clone the MeshCore repo:
 
     ```bash
-    git clone https://github.com/ripplebiz/MeshCore.git
+    git clone https://github.com/meshcore-dev/MeshCore.git
     ```
 
 2. Change into the project directory:

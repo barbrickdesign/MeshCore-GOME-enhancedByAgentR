@@ -16,14 +16,11 @@ For Ottawa and the rest of North America, use the following setting:
 This is the community-agreed frequency band for our local mesh.  
 It ensures maximum compatibility between nodes in the region.
 
-* How to Change Your Frequency
+## How to Change Your Frequency
 
-* Open the Meshtastic app or Web UI
-
-* Go to **Radio Configuration → LoRa**
-
-* Select the correct **Region / Preset** (United States)
-
-* Save and reboot your device
+1. Open the Meshtastic app or Web UI
+2. Go to **Radio Configuration → LoRa**
+3. Select the correct **Region / Preset** (United States)
+4. Save and reboot your device
 
 For detailed instructions, see the [official docs](https://meshtastic.org/docs/configuration/radio/).

@@ -20,7 +20,7 @@ Examples of pole mounts:
 
 * [Amazon – Adjustable Pole Mount](https://a.co/d/5U5cT4m)  
 * [AliExpress – Pole Clamp Option 1](https://www.aliexpress.com/item/1005004943447000.html)
-** [Mounting Guide](https://docs.rakwireless.com/product-categories/wisblock/rakbox-uo180x130x60/installation-guide/#mounting-guide)
+* [Mounting Guide](https://docs.rakwireless.com/product-categories/wisblock/rakbox-uo180x130x60/installation-guide/#mounting-guide)
 * [AliExpress – Pole Clamp Option 2](https://www.aliexpress.com/item/1005004943650198.html)  
 
 Examples of poles:
